@@ -15,9 +15,6 @@ I am a results-driven Software Developer with 9+ years of experience in designin
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=kamleshchaube&theme=omni&no-frame=false&no-bg=false&margin-w=4)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=kamleshchaube&limit=5&theme=nightowl&combine_all_yearly_contributions=true)
 
