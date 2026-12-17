@@ -18,7 +18,7 @@ Click a badge image to view its credential on Credly.
 
 <p align="center">
   <a href="https://www.credly.com/badges/a212c10f-a8dd-4d79-8c94-c492ce7e6511">
-    <img src="https://images.credly.com/size/340x340/images/db09a856-ad54-472d-abea-ad721bce7736/blob" width="150" alt="Cloud Technical Series October 2026: Gemini at Work" />
+    <img src="https://images.credly.com/size/340x340/images/db09a856-ad54-472d-abea-ad721bce7736/blob" width="300" hight="300" alt="Cloud Technical Series October 2026: Gemini at Work" />
   </a> Cloud Technical Series October 2026: Gemini at Work
 </p>
 
