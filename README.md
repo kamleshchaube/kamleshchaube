@@ -50,6 +50,14 @@ Click a badge image to view its credential on Credly.
           </p>  
     </td>
     <td>OnAir August 2026 - Build an AI-Powered F1 Analytics Agent with McLaren Racing</td>
+    <td>
+          <p align="center">
+            <a href="https://www.credly.com/badges/0982302b-e4ce-4ab2-9c14-f0ab44d544f9">
+            <img class="cr-badges-full-badge__img" src="https://images.credly.com/images/12e4f33a-2524-42a5-8997-0b365e8774d0/blob" alt="Labs: OnAir May '26 - Use MCP Tools with ADK Agents" width="140" height="140">
+            </a>
+          </p>
+    </td>
+    <td>Labs: OnAir May '26 - Use MCP Tools with ADK Agents</td>
   </tr>
   <tr>
     <td>
