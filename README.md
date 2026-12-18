@@ -16,7 +16,7 @@ Pune University · Nashik
 
 Click a badge image to view its credential on Credly.
 
-<table border=0>
+<table>
   <tr>
     <td>
         <p align="center">
