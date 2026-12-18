@@ -86,7 +86,7 @@ Click a badge image to view its credential on Credly.
             </a>
         </p>
     </td>
-    <td>Row 2, Cell 1</td>
+    <td>AI in Action</td>
     <td>Row 2, Cell 2</td>
   </tr>
   <tr>
