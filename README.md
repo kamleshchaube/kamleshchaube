@@ -62,12 +62,12 @@ Click a badge image to view its credential on Credly.
   <tr>
     <td>
           <p align="center">
-            <a href="https://www.credly.com/badges/0982302b-e4ce-4ab2-9c14-f0ab44d544f9">
-            <img class="cr-badges-full-badge__img" src="https://images.credly.com/images/12e4f33a-2524-42a5-8997-0b365e8774d0/blob" alt="Labs: OnAir May '26 - Use MCP Tools with ADK Agents" width="140" height="140">
+            <a href="https://www.credly.com/badges/7082af56-52c7-4551-b4db-8f127a6f4fce">
+            <img class="cr-badges-full-badge__img" src="https://images.credly.com/images/3a4eac3e-57f6-4427-8222-f5e521d3aea4/blob" alt="Labs: OnAir May 26 - Build a Dynamic Website with Gemini CLI" width="140" height="140">
             </a>
           </p>
     </td>
-    <td>Labs: OnAir May '26 - Use MCP Tools with ADK Agents</td>
+    <td>Labs: OnAir May 26 - Build a Dynamic Website with Gemini CLI</td>
   </tr>
   <tr>
     <td>Row 2, Cell 1</td>
@@ -86,7 +86,7 @@ Click a badge image to view its credential on Credly.
 <p align="center">
    
   
-  <a href="https://www.credly.com/badges/0982302b-e4ce-4ab2-9c14-f0ab44d544f9">Use MCP Tools with ADK Agents</a> ·
+  
   <a href="https://www.credly.com/badges/7082af56-52c7-4551-b4db-8f127a6f4fce">Build a Dynamic Website with Gemini CLI</a> ·
   <a href="https://www.credly.com/badges/aa664a01-cc57-46f3-9faf-828e37953db2">AI in Action</a> ·
   <a href="https://www.credly.com/badges/d9442103-851e-4e8f-8ab8-eded25d0bc00">AZ-400: Microsoft DevOps Solutions</a>
