@@ -70,6 +70,20 @@ Click a badge image to view its credential on Credly.
     <td>Labs: OnAir May 26 - Build a Dynamic Website with Gemini CLI</td>
   </tr>
   <tr>
+    <td>
+        <p align="center">
+            <a href="https://www.credly.com/badges/7082af56-52c7-4551-b4db-8f127a6f4fce">
+            <img class="cr-badges-full-badge__img" src="https://images.credly.com/images/3a4eac3e-57f6-4427-8222-f5e521d3aea4/blob" alt="Labs: OnAir May 26 - Build a Dynamic Website with Gemini CLI" width="140" height="140">
+            </a>
+        </p>
+    </td>
+    <td>
+        <p align="center">
+            <a href="https://www.credly.com/badges/aa664a01-cc57-46f3-9faf-828e37953db2">
+            <img class="cr-badges-full-badge__img" src="https://images.credly.com/images/d7aa4e4e-42be-4013-8bd9-90db89b55da8/blob" alt="AI in Action" width="140" height="140">
+            </a>
+        </p>
+    </td>
     <td>Row 2, Cell 1</td>
     <td>Row 2, Cell 2</td>
   </tr>
@@ -87,7 +101,7 @@ Click a badge image to view its credential on Credly.
    
   
   
-  <a href="https://www.credly.com/badges/7082af56-52c7-4551-b4db-8f127a6f4fce">Build a Dynamic Website with Gemini CLI</a> ·
+  
   <a href="https://www.credly.com/badges/aa664a01-cc57-46f3-9faf-828e37953db2">AI in Action</a> ·
   <a href="https://www.credly.com/badges/d9442103-851e-4e8f-8ab8-eded25d0bc00">AZ-400: Microsoft DevOps Solutions</a>
 </p>
