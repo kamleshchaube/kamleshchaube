@@ -25,25 +25,31 @@ Click a badge image to view its credential on Credly.
   </tr>
   <tr>
     <td>
-      <p align="center">
-      <a href="https://www.credly.com/badges/a212c10f-a8dd-4d79-8c94-c492ce7e6511">
-      <img src="https://images.credly.com/size/340x340/images/db09a856-ad54-472d-abea-ad721bce7736/blob" width="140" hight="140" alt="Cloud Technical Series October 2026: Gemini at Work" />
-      </a> 
-      </p>
+        <p align="center">
+        <a href="https://www.credly.com/badges/a212c10f-a8dd-4d79-8c94-c492ce7e6511">
+        <img src="https://images.credly.com/size/340x340/images/db09a856-ad54-472d-abea-ad721bce7736/blob" width="140" hight="140" alt="Cloud Technical Series October 2026: Gemini at Work" />
+        </a> 
+        </p>
     </td>
     <td>Cloud Technical Series October 2026: Gemini at Work</td>
     <td>
-      <p align="center">
-      <a href="https://www.credly.com/badges/172044fe-83f2-499b-826e-9c42ca9a5789">
-      <img src="https://images.credly.com/size/340x340/images/09f19df7-70ce-4a12-9854-5c5f23077137/blob" width="140" hight="140" alt="AI-Powered F1 Analytics Agent with McLaren Racing" />
-      </a> 
-      </p>
+        <p align="center">
+        <a href="https://www.credly.com/badges/172044fe-83f2-499b-826e-9c42ca9a5789">
+        <img src="https://images.credly.com/size/340x340/images/09f19df7-70ce-4a12-9854-5c5f23077137/blob" width="140" hight="140" alt="AI-Powered F1 Analytics Agent with McLaren Racing" />
+        </a> 
+        </p>
     </td>
     <td>AI-Powered F1 Analytics Agent with McLaren Racing</td>
   </tr>
   <tr>
-    <td>Row 2, Cell 1</td>
-    <td>Row 2, Cell 2</td>
+    <td>
+          <p align="center">
+            <a href="https://www.credly.com/badges/172044fe-83f2-499b-826e-9c42ca9a5789">
+            <img class="cr-badges-full-badge__img" src="https://images.credly.com/size/340x340/images/09f19df7-70ce-4a12-9854-5c5f23077137/blob" alt="Labs: OnAir August 2026 - Build an AI-Powered F1 Analytics Agent with McLaren Racing" width="140" height="140">
+            </a>
+          </p>  
+    </td>
+    <td>OnAir August 2026 - Build an AI-Powered F1 Analytics Agent with McLaren Racing</td>
   </tr>
   <tr>
     <td>Row 2, Cell 1</td>
@@ -64,9 +70,7 @@ Click a badge image to view its credential on Credly.
 
 
 <p align="center">
-  <a href="https://www.credly.com/badges/172044fe-83f2-499b-826e-9c42ca9a5789">
-    <img class="cr-badges-full-badge__img" src="https://images.credly.com/size/340x340/images/09f19df7-70ce-4a12-9854-5c5f23077137/blob" alt="Labs: OnAir August 2026 - Build an AI-Powered F1 Analytics Agent with McLaren Racing" width="140" height="140">
-  </a> ·
+   
   
   <a href="https://www.credly.com/badges/0982302b-e4ce-4ab2-9c14-f0ab44d544f9">Use MCP Tools with ADK Agents</a> ·
   <a href="https://www.credly.com/badges/7082af56-52c7-4551-b4db-8f127a6f4fce">Build a Dynamic Website with Gemini CLI</a> ·
