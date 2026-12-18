@@ -61,6 +61,15 @@ Click a badge image to view its credential on Credly.
   </tr>
   
   <tr>
+    <td>
+        <p align="center">
+            <a href="https://www.credly.com/badges/aa664a01-cc57-46f3-9faf-828e37953db2">
+            <img class="cr-badges-full-badge__img" src="https://images.credly.com/images/d7aa4e4e-42be-4013-8bd9-90db89b55da8/blob" alt="AI in Action" width="140" height="140">
+            </a>
+        </p>
+    </td>
+    <td>AI in Action</td>
+    
     <td>Row 2, Cell 1</td>
     <td>Row 2, Cell 2</td>
   </tr>
