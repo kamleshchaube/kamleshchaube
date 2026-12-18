@@ -18,12 +18,6 @@ Click a badge image to view its credential on Credly.
 
 <table border=1>
   <tr>
-    <th>Header 1</th>
-    <th>Header 2</th>
-    <th>Header 1</th>
-    <th>Header 2</th>
-  </tr>
-  <tr>
     <td>
         <p align="center">
         <a href="https://www.credly.com/badges/a212c10f-a8dd-4d79-8c94-c492ce7e6511">
