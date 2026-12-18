@@ -16,6 +16,17 @@ Pune University · Nashik
 
 Click a badge image to view its credential on Credly.
 
+<table border=1>
+  <tr>
+    <th>Header 1</th>
+    <th>Header 2</th>
+  </tr>
+  <tr>
+    <td>Row 2, Cell 1</td>
+    <td>Row 2, Cell 2</td>
+  </tr>
+</table>
+
 <p align="center">
   <a href="https://www.credly.com/badges/a212c10f-a8dd-4d79-8c94-c492ce7e6511">
     <img src="https://images.credly.com/size/340x340/images/db09a856-ad54-472d-abea-ad721bce7736/blob" width="140" hight="140" alt="Cloud Technical Series October 2026: Gemini at Work" />
